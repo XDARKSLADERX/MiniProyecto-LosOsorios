@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Los Osorios | Mi Perfil</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="assets/LosOsorios.png" type="image/png">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        <img src="assets/LosOsorios.png" alt="Logo Los Osorios">
+        <span>Los Osorios</span>
+    </div>
+
+    <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="catalogo.html">Catalogo</a>
+        <a href="personaliza.html">Personaliza</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <div class="header-derecha">
+        <div id="carrito-area"></div>
+        <div id="auth-area">
+            <a href="login.html" class="btn btn-primario">Ingresar</a>
+        </div>
+        <button class="menu-hamburguesa" aria-label="Abrir menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<section class="pagina-titulo">
+    <span class="badge">Mi cuenta</span>
+    <h1>Mi Perfil</h1>
+    <p>Administra tu foto y revisa los ositos que has personalizado.</p>
+</section>
+
+<div id="perfil-datos" class="perfil-card">
+    <img id="perfil-foto" class="avatar-grande" src="assets/avatar-default.svg" alt="Foto de perfil">
+
+    <div class="perfil-info">
+        <h2 id="perfil-nombre">Cargando...</h2>
+        <p id="perfil-email"></p>
+
+        <form id="form-foto" class="form-foto">
+            <input type="file" id="input-foto" accept=".jpg,.jpeg,.png,.webp">
+            <button type="submit" class="btn btn-primario">Cambiar foto</button>
+        </form>
+        <div id="estado-foto" class="mensaje-estado"></div>
+
+        <button id="btn-logout" class="btn btn-secundario" style="margin-top:16px;">Cerrar sesion</button>
+    </div>
+</div>
+
+<div class="seccion-titulo">
+    <span class="badge">Mis diseños</span>
+    <h2>Mis Ositos Personalizados</h2>
+</div>
+
+<div class="catalogo-grid" id="mis-ositos">
+    <p>Cargando tus ositos...</p>
+</div>
+
+<footer class="footer">
+    <div class="contenedor">
+        <div>
+            <h4>Los Ositos</h4>
+            <p>Cada abrazo cuenta una historia.</p>
+        </div>
+        <div>
+            <h4>Contacto</h4>
+            <ul>
+                <li><a href="contacto.html">WhatsApp</a></li>
+                <li><a href="contacto.html">Instagram</a></li>
+                <li><a href="contacto.html">TikTok</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Ayuda</h4>
+            <ul>
+                <li><a href="#">Preguntas frecuentes</a></li>
+                <li><a href="#">Politicas</a></li>
+                <li><a href="#">Terminos y condiciones</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

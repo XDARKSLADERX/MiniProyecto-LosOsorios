@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Los Osorios | Registro</title>
+<link rel="icon" href="assets/LosOsorios.png" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        <img src="assets/LosOsorios.png" alt="Logo Los Osorios">
+        <span>Los Osorios</span>
+    </div>
+
+    <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="catalogo.html">Catalogo</a>
+        <a href="personaliza.html">Personaliza</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <div class="header-derecha">
+        <div id="carrito-area"></div>
+        <div id="auth-area">
+            <a href="login.html" class="btn btn-primario">Ingresar</a>
+        </div>
+        <button class="menu-hamburguesa" aria-label="Abrir menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<section class="pagina-titulo">
+    <span class="badge">Crear cuenta</span>
+    <h1>Unete a Los Ositos</h1>
+    <p>Registrate para guardar tus ositos personalizados.</p>
+</section>
+
+<form class="formulario" id="form-registro">
+    <div class="campo">
+        <label for="reg_nombre">Nombre completo</label>
+        <input type="text" id="reg_nombre" placeholder="Tu nombre" required>
+    </div>
+
+    <div class="campo">
+        <label for="reg_email">Correo electronico</label>
+        <input type="email" id="reg_email" placeholder="tucorreo@ejemplo.com" required>
+    </div>
+
+    <div class="campo">
+        <label for="reg_password">Contraseña</label>
+        <input type="password" id="reg_password" placeholder="********" required>
+    </div>
+
+    <button type="submit" class="btn btn-primario">Registrarme</button>
+    <div id="estado-registro" class="mensaje-estado"></div>
+
+    <p style="margin-top:16px; font-size:0.9rem; color:var(--texto-gris);">
+        ¿Ya tienes cuenta? <a href="login.html" style="color:var(--marron-boton); font-weight:600;">Ingresa aqui</a>
+    </p>
+</form>
+
+<footer class="footer">
+    <div class="contenedor">
+        <div>
+            <h4>Los Ositos</h4>
+            <p>Cada abrazo cuenta una historia.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

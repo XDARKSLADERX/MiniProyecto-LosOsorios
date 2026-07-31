@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Los Osorios | Personaliza</title>
+<link rel="icon" href="assets/LosOsorios.png" type="image/png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        <img src="assets/LosOsorios.png" alt="Logo Los Osorios">
+        <span>Los Osorios</span>
+    </div>
+
+    <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="catalogo.html">Catalogo</a>
+        <a href="personaliza.html" class="activo">Personaliza</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <div class="header-derecha">
+        <div id="carrito-area"></div>
+        <div id="auth-area">
+            <a href="login.html" class="btn btn-primario">Ingresar</a>
+        </div>
+        <button class="menu-hamburguesa" aria-label="Abrir menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<section class="pagina-titulo">
+    <span class="badge">Personaliza</span>
+    <h1>Diseña tu propio osito</h1>
+    <p>Elige el color, la ropa, un accesorio y agrega un mensaje especial.</p>
+</section>
+
+<form class="formulario" id="form-personaliza">
+    <div class="campo">
+        <label for="nombre_osito">Nombre del osito</label>
+        <input type="text" id="nombre_osito" placeholder="Ej: Teddy" required>
+    </div>
+
+    <div class="campo">
+        <label for="color_pelaje">Color de pelaje</label>
+        <select id="color_pelaje" required>
+            <option value="Cafe claro">Cafe claro</option>
+            <option value="Cafe oscuro">Cafe oscuro</option>
+            <option value="Blanco">Blanco</option>
+            <option value="Gris">Gris</option>
+        </select>
+    </div>
+
+    <div class="campo">
+        <label for="color_ropa">Color de ropa</label>
+        <select id="color_ropa" required>
+            <option value="Verde">Verde</option>
+            <option value="Azul">Azul</option>
+            <option value="Rosado">Rosado</option>
+            <option value="Rojo">Rojo</option>
+        </select>
+    </div>
+
+    <div class="campo">
+        <label for="accesorio">Accesorio</label>
+        <select id="accesorio">
+            <option value="Ninguno">Ninguno</option>
+            <option value="Birrete de graduacion">Birrete de graduacion</option>
+            <option value="Corazon">Corazon</option>
+            <option value="Moño">Moño</option>
+        </select>
+    </div>
+
+    <div class="campo">
+        <label for="mensaje_personaliza">Mensaje personalizado</label>
+        <textarea id="mensaje_personaliza" placeholder="Escribe una dedicatoria para tu osito..."></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primario">Guardar mi osito</button>
+    <div id="estado-personaliza" class="mensaje-estado"></div>
+</form>
+
+<footer class="footer">
+    <div class="contenedor">
+        <div>
+            <h4>Los Ositos</h4>
+            <p>Cada abrazo cuenta una historia.</p>
+        </div>
+        <div>
+            <h4>Contacto</h4>
+            <ul>
+                <li><a href="contacto.html">WhatsApp</a></li>
+                <li><a href="contacto.html">Instagram</a></li>
+                <li><a href="contacto.html">TikTok</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Ayuda</h4>
+            <ul>
+                <li><a href="#">Preguntas frecuentes</a></li>
+                <li><a href="#">Politicas</a></li>
+                <li><a href="#">Terminos y condiciones</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

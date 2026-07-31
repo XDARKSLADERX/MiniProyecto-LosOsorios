@@ -1,0 +1,15 @@
+{
+  "name": "los-ositos-backend",
+  "version": "1.0.0",
+  "description": "API en Express para la tienda Los Ositos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "multer": "^2.2.0",
+    "mysql2": "^3.10.0"
+  }
+}
